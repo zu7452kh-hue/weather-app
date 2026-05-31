@@ -2,7 +2,7 @@
 
 A clean, responsive, and modern Weather Application that displays real-time weather metrics for a primary city along with a quick-reference data table for other major global cities.
 
-🚀 **[Click here to view the Live App](https://zu7452kh-hue.github.io/weather-app/)**
+🚀 **[Click here to view the Live App]( https://zu7452kh-hue.github.io/weather-app/)**
 
 ---
 
